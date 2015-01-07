@@ -6,14 +6,16 @@
 
 ## Steps
 
-1. Clone the OSR repository
+[1] Clone the OSR repository
   - Copy the repository URL in the clipboard (Ctrl + c): `https://github.com/unicesi/online-store-retailer`
   - In Eclipse, open the GIT perspective and right-click inside the left panel (Git Repositories), then click in the popup option **Paste Repository Path or URI**. 
   - Fill the text fields in the emergent window (you can skip the port field) and click _Next_.
   - Select the **master** branch and click _Next_.
   - Provide a directory for the repository and click _Finish_.
 
-2. Import the repository as General project
+***
+
+[2] Import the repository as General project
 
   - Click in `File > Import`, select **Projects from Git** and click _Next_.
 
@@ -35,7 +37,9 @@
 
 ![5. Importing a general project](https://cloud.githubusercontent.com/assets/1284036/5647193/bf33b764-9651-11e4-937e-726bbf9c175d.png)
 
-3. Once you have imported your repository in Eclipse, you have to configure the characteristics and requirements for your Java EE project (the project facets).
+***
+
+[3] Once you have imported your repository in Eclipse, you have to configure the characteristics and requirements for your Java EE project (the project facets).
   - Right-click in your project, and click in the **Properties** option.
 
 ![1. Configuring as Java EE project](https://cloud.githubusercontent.com/assets/1284036/5647264/6ef0946a-9652-11e4-8ac8-ac551328f534.png)
@@ -56,7 +60,9 @@
 
   - In the same window, select **Deployment Assembly** from the left panel. Click in **Add** from the right panel and select **Java Build Path Entries** and click _Next_. Finally, select Ivy and click _Finish_.
 
-4. The final step consists in compiling the Vaadin theme and widget set; as you can see, these files have been excluded from the repository, and it is your responsibility to compile them when needed. To compile those files using the Vaadin 7.0 plugin, click the **Compile** button (two gears) in the toolbar.
+***
+
+[4] The final step consists in compiling the Vaadin theme and widget set; as you can see, these files have been excluded from the repository, and it is your responsibility to compile them when needed. To compile those files using the Vaadin 7.0 plugin, click the **Compile** button (two gears) in the toolbar.
 
 ![Vaadin compile button](https://cloud.githubusercontent.com/assets/1284036/5648072/a5ca6a40-9659-11e4-95b5-95b282bb1fbb.png)
 
