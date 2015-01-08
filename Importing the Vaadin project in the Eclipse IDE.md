@@ -1,9 +1,9 @@
-## Dependencies
+## Requirements
 Before importing the project in Eclipse, you have to install the following plugins and runtimes:
 
 + [EGit](http://eclipse.org/egit/)
 + [Apache IvyDE & Vaadin 7](https://vaadin.com/book/vaadin7/-/page/getting-started.eclipse.html)
-+ [GlassFish 4](https://glassfish.java.net/download.html) 
++ [GlassFish](https://glassfish.java.net/download.html) >= 4
 
 ## Steps
 
