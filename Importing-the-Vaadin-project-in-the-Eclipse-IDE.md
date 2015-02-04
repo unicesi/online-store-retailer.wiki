@@ -82,7 +82,7 @@ At this point your Java EE project is ready to be deployed in Glassfish. You sho
 
 ## Troubleshooting
 
-If project deployment raise the error "failed to load widgetset.nocache.js" (or something similar), you may want to check that _WebContent/WEB-INF/web.xml_ is pointing to the correct directory, that can be found under WebContent/VAADIN/widgetsets:
+If project deployment raises the error "failed to load widgetset.nocache.js" (or similar), you may want to check that the _WebContent/WEB-INF/web.xml_ file points to the correct directory, which can be found under WebContent/VAADIN/widgetsets. The web.xml should look like this:
 
     <servlet>
         ...
@@ -96,4 +96,4 @@ If project deployment raise the error "failed to load widgetset.nocache.js" (or 
         ...
     </servlet>
 
-The `param-value` must be the same of the widgetset directory name, and looks like `co.edu.icesi.driso.osr.ui.widgetset.<widgetset-given-name>`.
+The `<param-value>` must be the widgetset directory name, for example `co.edu.icesi.driso.osr.ui.widgetset.<widgetset-given-name>`.
