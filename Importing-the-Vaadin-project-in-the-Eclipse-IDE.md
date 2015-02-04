@@ -68,3 +68,21 @@ Before importing the project in Eclipse, you have to install the following plugi
 ![Vaadin compile button](https://cloud.githubusercontent.com/assets/1284036/5648072/a5ca6a40-9659-11e4-95b5-95b282bb1fbb.png)
 
 At this point your Java EE project is ready to be deployed in Glassfish. You should be able to navigate to the store visiting `http://localhost:8080/<your-project-name>` (if you are using port 8080).
+
+## Troubleshooting
+
+If project deployment raise the error "failed to load widgetset.nocache.js" (or something similar), you may want to check that _WebContent/WEB-INF/web.xml_ is pointing to the correct directory, that can be found under WebContent/VAADIN/widgetsets:
+
+    <servlet>
+        ...
+        <init-param>
+    	    <description>
+    	        Application widgetset
+            </description>
+    	    <param-name>widgetset</param-name>
+    	    <param-value>co.edu.icesi.driso.osr.ui.widgetset.OnlinestoreretaileruiWidgetset</param-value>
+        </init-param>
+        ...
+    </servlet>
+
+The `param-value` must be the same of the widgetset directory name, and looks like `co.edu.icesi.driso.osr.ui.widgetset.<widgetset-given-name>`.
