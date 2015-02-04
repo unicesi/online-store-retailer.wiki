@@ -1,3 +1,14 @@
+# Contents
+1. [Requirements](#requirements)
+2. [Steps](#steps)
+   * Clone the OSR repository
+   * Import the repository as a General project
+   * Configure the Eclipse project as a Java EE project
+   * Compilation of the Vaadin theme and widget set
+3. [Troubleshooting](#troubleshooting)
+
+---
+
 ## Requirements
 Before importing the project in Eclipse, you have to install the following plugins and runtimes:
 
@@ -16,7 +27,7 @@ Before importing the project in Eclipse, you have to install the following plugi
 
 ***
 
-[2] Import the repository as General project
+[2] Import the repository as a General project
 
   - Click in `File > Import`, select **Projects from Git** and click _Next_.
 
