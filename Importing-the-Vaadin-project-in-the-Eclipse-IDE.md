@@ -96,4 +96,4 @@ If project deployment raises the error "failed to load widgetset.nocache.js" (or
         ...
     </servlet>
 
-The `<param-value>` must be the widgetset directory name, for example `co.edu.icesi.driso.osr.ui.widgetset.<widgetset-given-name>`.
+The `<param-value>` must be the widgetset directory name, for example `co.edu.icesi.driso.osr.ui.widgetset.«widgetset-given-name»`.
